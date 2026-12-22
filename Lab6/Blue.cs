@@ -81,9 +81,6 @@ namespace Lab6
                 while (start > 0 && signs.Contains(answer[start - 1])) start--;
                 while (end < answer.Length && signs.Contains(answer[end])) end++;
 
-                if (end < answer.Length && ".!?".Contains(answer[end]))
-                    while (start > 0 && answer[start - 1] == ' ') start--;
-
                 bool needSpace = start > 0 && end < answer.Length &&
                     !punctuations.Contains(answer[start - 1]) && !punctuations.Contains(answer[end]);
                 answer = answer.Remove(start, end - start);
